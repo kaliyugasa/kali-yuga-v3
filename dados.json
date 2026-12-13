@@ -418,11 +418,11 @@
   "fotoPerfil": "/img/arthur.jpg",
   "estatisticas": [
     {
-      "value": "+45",
+      "value": "+48",
       "label": "Trabalhos realizados"
     },
     {
-      "value": "+202",
+      "value": "+221",
       "label": "Tiragens feitas"
     }
   ]
